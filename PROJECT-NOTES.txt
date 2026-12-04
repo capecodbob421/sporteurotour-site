@@ -1,5 +1,6 @@
 SPORT EUROTOUR WEBSITE REBUILD - PROJECT NOTES
-Updated August 18, 2026. Paste this into Claude to resume the project with full context.
+Updated December 4, 2026. Read the CURRENT STATE block first; the dated log at the bottom
+has the detail.
 
 ================================================================================
 CURRENT STATE - READ THIS FIRST. Everything below this block is dated history.
@@ -10,7 +11,29 @@ A static HTML site. No framework, no build step. Every page is hand-written HTML
 its CSS in a <style> block in the head. GitHub is the master copy. Cloudflare Pages
 auto-publishes the main branch to https://sporteurotour.com in about a minute.
 
-START EVERY CLAUDE SESSION WITH THESE THREE WORDS
+WHERE WE ARE (Dec 4, 2026)
+- Site is stable. Latest work, all live: floating REGISTER HERE button on every page
+  except /faceoff (Nov 11), Face Off page + toy v1.5 at /faceoff (Nov 23-24, unlinked,
+  noindex), Google Analytics GA4 with register_click tracking and the internal-traffic
+  filter (Nov 24), US-parent wording on itinerary27 (Nov 24).
+- Desktop folder and GitHub matched on Dec 4 (checked file by file).
+- NEW HOME FOR THIS WORK: Bob now has a Claude project called "SportEuroTour Website"
+  with this repo attached. Work there, on the repo directly. That replaces the old
+  "sync from GitHub" + drag-and-drop ritual below (still valid as a fallback).
+- NEXT UP (Bob picks):
+  1. GA report: first full week of data landed Dec 1. Pull a US-only view (GA and
+     Search Console, Country = United States) next to the totals.
+  2. Face Off seasonal headline ended Dec 1. Decide: keep /faceoff as is, link it
+     from the site, or retire it until the next tournament season.
+  3. Old open items below (team pricing, $295 deposit on teams.html, hotel code
+     EUROTOUR27, unused 2026 photos in images/).
+  4. Confirm WP Engine "EuroTour" account was cancelled (was due before Oct 4, 2026;
+     see entry 16). If not, cancel it: nothing depends on it.
+- NOTE: this GitHub repo is PUBLIC. Live visitors can't see the notes (.assetsignore),
+  but anyone on GitHub can read every file, including members27 and these notes.
+  Never put prices not yet announced, guest names, codes or keys in the repo.
+
+IF WORKING FROM THE DESKTOP FOLDER (fallback), START WITH THESE THREE WORDS
   "sync from GitHub"
 Claude pulls the current files from
 raw.githubusercontent.com/capecodbob421/sporteurotour-site/main/ and refreshes the
@@ -29,6 +52,9 @@ PUBLIC, in the top nav, indexed by Google:
                     (262166334156153). Was private; made public Aug 14, 2026.
 PUBLIC, not in the nav:
   terms.html   privacy.html   404.html
+  ask.html     Free recruiting chat (embeds the RecruitRoot chat).
+  faceoff.html + faceoff-app.html   Face Off toy. Unlinked and noindex. Toy is built
+               in the Face off project folder; do not edit faceoff-app.html here.
 PRIVATE (noindex, not in nav, shared by direct link only):
   members26.html    2026 members page. FINISHED EVENT, kept as a historical record.
                     Do not update prices or content. It keeps $275 on purpose.
@@ -104,7 +130,7 @@ OPEN ITEMS
   - Two $295 deposit references remain on teams.html (the "Is there a payment plan?"
     FAQ and the Cancellation Policy accordion). Confirm they hold for team bookings.
   - members27 hotel booking code EUROTOUR27 still needs confirming with the hotel.
-  - WP Engine: cancel around Aug 20, 2026.
+  - WP Engine: EuroTour account was to be cancelled before Oct 4, 2026. Confirm it was.
   - images/ holds 2026 tour photos in webp (windmill, bus, ferry, Jayna and Bob) that
     are in the repo but not placed on any page yet.
 
