@@ -1,5 +1,5 @@
 SPORT EUROTOUR WEBSITE REBUILD - PROJECT NOTES
-Updated December 4, 2026. Read the CURRENT STATE block first; the dated log at the bottom
+Updated December 9, 2026. Read the CURRENT STATE block first; the dated log at the bottom
 has the detail.
 
 ================================================================================
@@ -11,7 +11,17 @@ A static HTML site. No framework, no build step. Every page is hand-written HTML
 its CSS in a <style> block in the head. GitHub is the master copy. Cloudflare Pages
 auto-publishes the main branch to https://sporteurotour.com in about a minute.
 
-WHERE WE ARE (Dec 4, 2026)
+WHERE WE ARE (Dec 9, 2026)
+- Dec 9: AGE AND GRAD-YEAR LIMITS REMOVED for 2027 athletes (Bob's decision). itinerary27
+  title, meta/og, JSON-LD, hero, dates card, WHO line, Eligibility and FAQ 1 now use
+  readiness wording; homepage "female high school athletes" -> "female athletes".
+  Approved standard, use verbatim: "This week rewards players who already understand the
+  game, have the athletic tools to keep up, and the stamina to train hard day after day.
+  We don't set a grad year cutoff. We do review every player to make sure the week is the
+  right fit." NEVER write "any age", "all ages" or "age doesn't matter": Bob needs room
+  to say no. Old scratch page hero-preview.html deleted.
+  STILL OPEN: WeTravel trip is named "...for High School Athletes 2027" and that slug is
+  in every REGISTER link. If Bob renames it, update the fab-reg/register links sitewide.
 - Site is stable. Latest work, all live: floating REGISTER HERE button on every page
   except /faceoff (Nov 11), Face Off page + toy v1.5 at /faceoff (Nov 23-24, unlinked,
   noindex), Google Analytics GA4 with register_click tracking and the internal-traffic
